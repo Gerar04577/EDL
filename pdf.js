@@ -1,4 +1,6 @@
-/* EDL — Procès-verbal en PDF   ·   pdf 2.34.24 (02/10/2026) : clause d'aménagement et de
+/* EDL — Procès-verbal en PDF   ·   pdf 2.34.25 (27/11/2026) : clause d'aménagement et de
+   2.34.25 : version alignée. Aucun changement de comportement.
+
    2.34.24 : version alignée. Aucun changement de comportement.
 
    2.34.23 : version alignée. Aucun changement de comportement.

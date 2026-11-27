@@ -1,4 +1,12 @@
-/* EDL — Écrans   ·   app 2.34.24 (02/10/2026)
+/* EDL — Écrans   ·   app 2.34.25 (27/11/2026)
+
+   2.34.25 : BOUTON « VÉRIFIER DANS MIROIR » sur l'écran de fin de visite.
+   Il ouvre l'application Miroir sur cette visite. Miroir lit le fichier de
+   la visite déposé dans OneDrive, télécharge chaque photographie et la
+   compare à l'empreinte SHA-256 calculée ici, sur l'appareil, au moment de
+   la prise : identique au bit près, ou à reprendre. Lecture seule : Miroir
+   ne modifie rien dans OneDrive. Rien d'autre ne change dans EDL — ni la
+   prise de vue, ni la file d'envoi, ni la signature, ni le courriel.
 
    2.34.24 : UN ÉCHEC DE RETRAIT POUVAIT RESTER MUET, et un compte de
    plus était faux.
@@ -1889,6 +1897,13 @@ function ecranFinVisite(visite, message) {
     </span></div>`;
 
   vue(`${message || ""}
+    <div class="bloc"><h2>Vérifier les photographies dans OneDrive</h2>
+      <p class="note">Miroir compare chaque photographie déposée dans OneDrive à
+      celle prise sur place (empreinte SHA-256) et signale celles à reprendre.
+      Lecture seule : rien n'est modifié.</p>
+      <button class="secondaire" id="btn-miroir">Vérifier dans Miroir</button>
+    </div>
+
     <div class="bloc"><h2>Ce qui sera fait</h2>
       ${inter("courriel", "Courriel au locataire, procès-verbal signé joint",
               E.finCourriel, destinataires.length === 0)}
@@ -1980,6 +1995,20 @@ function ecranFinVisite(visite, message) {
   };
 
   $("btn-retour").onclick = () => ecranAccueil();
+
+  /* 2.34.25 : ouvre Miroir sur cette visite. Aucune donnée n'est envoyée
+     ailleurs que dans l'adresse : le numéro de la visite et l'emplacement
+     du dossier où EDL a déposé le fichier de la visite. */
+  $("btn-miroir").onclick = () => {
+    const b = V.bien || {};
+    const q = new URLSearchParams({
+      edl: V.visit_id,
+      d: b.dossier_cible_drive_id || "",
+      f: b.dossier_cible_item_id || "",
+      u: b.unite_source || "",
+    });
+    window.open("https://gerar04577.github.io/Miroir-/?" + q.toString(), "_blank");
+  };
 }
 
 function afficherFin(html) {
