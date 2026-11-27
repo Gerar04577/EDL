@@ -1,5 +1,6 @@
-/* EDL — Démarrage d'une visite   ·   visite 2.34.26 (27/11/2026)
+/* EDL — Démarrage d'une visite   ·   visite 2.34.27 (27/11/2026)
 
+   2.34.27 : version alignée. Aucun changement de comportement.
    2.34.26 : marques de version internes d'app.js, pdf.js et visite.js remises en accord (2.34.25 affichait « Mise à jour incomplète »).
    2.34.25 : version alignée. Aucun changement de comportement.
 
@@ -65,7 +66,7 @@
    du logement qu'une visite entière sans savoir où déposer les fichiers. */
 
 /* Marque de version : comparée au démarrage à celle d'app.js. */
-var VERSION_VISITE_JS = "2.34.26";
+var VERSION_VISITE_JS = "2.34.27";
 
 /* Étape 1 — le dossier de l'unité, dans le dossier de l'immeuble.
    Renvoie soit une résolution unique, soit la liste des candidats

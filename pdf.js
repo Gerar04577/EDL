@@ -1,4 +1,5 @@
-/* EDL — Procès-verbal en PDF   ·   pdf 2.34.26 (27/11/2026) : clause d'aménagement et de
+/* EDL — Procès-verbal en PDF   ·   pdf 2.34.27 (27/11/2026) : clause d'aménagement et de
+   2.34.27 : version alignée. Aucun changement de comportement.
    2.34.26 : marques de version internes d'app.js, pdf.js et visite.js remises en accord (2.34.25 affichait « Mise à jour incomplète »).
    2.34.25 : version alignée. Aucun changement de comportement.
 
@@ -69,7 +70,7 @@
 */
 
 /* Marque de version : comparée à celle d'app.js avant toute fabrication. */
-var VERSION_PDF_JS = "2.34.26";
+var VERSION_PDF_JS = "2.34.27";
 
 /* Rouge des titres d'avenant et de prêt : #c0392b, celui du bloc « Bail ». */
 var PDF_ROUGE_TITRE = [192, 57, 43];

@@ -1,5 +1,6 @@
-/* EDL — Mode d'emploi   ·   aide 2.34.26 (27/11/2026)
+/* EDL — Mode d'emploi   ·   aide 2.34.27 (27/11/2026)
 
+   2.34.27 : nouvelle section « 8 bis. Vérifier les photographies avec Miroir » (où est le bouton, quand, première fois, lecture du résultat).
    2.34.26 : version alignée. Aucun changement de comportement.
    2.34.25 : version alignée. Aucun changement de comportement.
 
@@ -640,6 +641,32 @@ var AIDE = [
       "du procès-verbal est l'ANNEXE : chaque photographie y figure avec sa date, son " +
       "heure et son empreinte. C'est elle qui permet de vérifier, des années plus tard, " +
       "qu'une photographie produite est bien celle qui a été présentée au locataire.",
+  },
+  {
+    titre: "8 bis. Vérifier les photographies avec Miroir",
+    corps: [
+      "OÙ EST LE BOUTON : il n'est PAS sur l'accueil. Il se trouve sur l'écran de fin " +
+      "de visite, dans le bloc « Vérifier les photographies dans OneDrive » : bouton " +
+      "« Vérifier dans Miroir ».",
+      "QUAND : après la signature, une fois toutes les photographies envoyées — la " +
+      "barre du haut ne doit plus en annoncer en attente.",
+      "CE QU'IL FAIT : Miroir relit dans OneDrive chaque photographie de la visite et " +
+      "la compare, au bit près, à l'empreinte calculée par EDL au moment de la prise. " +
+      "Il ne fait que lire : rien n'est modifié ni effacé dans OneDrive.",
+      "LA PREMIÈRE FOIS : le bouton ouvre Miroir dans Safari, pas dans la pastille " +
+      "Miroir — l'iPhone les tient séparés. Miroir demande donc une fois le prénom, " +
+      "puis la connexion Microsoft ; la vérification démarre ensuite toute seule. Les " +
+      "fois suivantes, il n'y a plus rien à refaire.",
+      "LE RÉSULTAT : ✅ identique — rien à faire. ⏳ en attente d'envoi — la photo est " +
+      "encore sur le téléphone : appuie sur « Envoyer » dans EDL, puis relance la " +
+      "vérification. ❌ à reprendre — la photo n'est pas arrivée identique dans " +
+      "OneDrive. Le document étant signé, on ne le modifie pas : tant que tu es sur " +
+      "place, avec le locataire, refais la photographie par « Rectifier » (section 9), " +
+      "puis fais signer la nouvelle version.",
+    ],
+    attention: "Fais la vérification AVANT de quitter le logement : une photographie " +
+      "à reprendre ne peut plus l'être une fois le locataire parti ou les lieux changés. " +
+      "Miroir ne touche jamais à OneDrive : il signale, c'est toi qui décides.",
   },
   {
     titre: "9. Corriger une erreur après signature",

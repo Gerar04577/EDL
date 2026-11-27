@@ -1,5 +1,6 @@
-/* EDL — Microsoft Graph   ·   graph 2.34.26 (27/11/2026)
+/* EDL — Microsoft Graph   ·   graph 2.34.27 (27/11/2026)
 
+   2.34.27 : version alignée. Aucun changement de comportement.
    2.34.26 : version alignée. Aucun changement de comportement.
    2.34.25 : version alignée. Aucun changement de comportement.
 
