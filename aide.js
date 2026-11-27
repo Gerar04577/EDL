@@ -1,5 +1,6 @@
-/* EDL — Mode d'emploi   ·   aide 2.34.25 (27/11/2026)
+/* EDL — Mode d'emploi   ·   aide 2.34.26 (27/11/2026)
 
+   2.34.26 : version alignée. Aucun changement de comportement.
    2.34.25 : version alignée. Aucun changement de comportement.
 
    2.34.24 : version alignée. Aucun changement de comportement.

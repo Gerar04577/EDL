@@ -1,5 +1,6 @@
-/* EDL — Copie locale de l'application   ·   sw 2.34.25 (27/11/2026)
+/* EDL — Copie locale de l'application   ·   sw 2.34.26 (27/11/2026)
 
+   2.34.26 : numéro de cache seul.
    2.34.25 : numéro de cache seul.
 
    2.34.24 : numéro de cache seul.
@@ -51,7 +52,7 @@
    copie et les corrections ne sont jamais visibles. C'est le seul piège de
    ce mécanisme, et il est silencieux. */
 
-const VERSION = "2.34.25";  // sw 2.34.25 (27/11/2026) — commentaires rectifiés
+const VERSION = "2.34.26";  // sw 2.34.26 (27/11/2026) — commentaires rectifiés
 const CACHE = "edl-" + VERSION;
 
 const FICHIERS = [

@@ -1,5 +1,6 @@
-/* EDL — Écrans   ·   app 2.34.25 (27/11/2026)
+/* EDL — Écrans   ·   app 2.34.26 (27/11/2026)
 
+   2.34.26 : marques de version internes d'app.js, pdf.js et visite.js remises en accord (2.34.25 affichait « Mise à jour incomplète »).
    2.34.25 : BOUTON « VÉRIFIER DANS MIROIR » sur l'écran de fin de visite.
    Il ouvre l'application Miroir sur cette visite. Miroir lit le fichier de
    la visite déposé dans OneDrive, télécharge chaque photographie et la
@@ -179,7 +180,7 @@
    Étape 3 : démarrage d'une visite. La capture arrive à l'étape suivante. */
 
 /* Marque de version : les autres fichiers doivent porter la même. */
-var VERSION_APP_JS = "2.34.24";
+var VERSION_APP_JS = "2.34.26";
 
 var E = {
   installee: false,
